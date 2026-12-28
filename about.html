@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Amber Cup | Our Story</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Be+Vietnam+Pro:wght@400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100..900&family=Libre+Caslon+Text:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-item:nth-child(even) { margin-top: 2rem; }
+        .dotted-leader {
+            border-bottom: 2px dotted #887364;
+            flex-grow: 1;
+            margin: 0 10px;
+            height: 1.2em;
+        }
+        .floating-label-input:focus-within label,
+        .floating-label-input input:not(:placeholder-shown) + label {
+            transform: translateY(-1.5rem) scale(0.85);
+            color: #8d4b00;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#745853",
+                    "primary-container": "#b15f00",
+                    "surface-bright": "#fbf9f5",
+                    "tertiary-fixed": "#d8e8ca",
+                    "on-tertiary-fixed-variant": "#3d4b35",
+                    "outline": "#887364",
+                    "outline-variant": "#dbc2b0",
+                    "surface-container-low": "#f5f3ef",
+                    "primary-fixed-dim": "#ffb77d",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#131f0c",
+                    "secondary-fixed": "#ffdad4",
+                    "background": "#fbf9f5",
+                    "on-background": "#1b1c1a",
+                    "tertiary-fixed-dim": "#bcccaf",
+                    "primary": "#8d4b00",
+                    "secondary-fixed-dim": "#e3beb8",
+                    "primary-fixed": "#ffdcc3",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#904d00",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#ffb77d",
+                    "secondary-container": "#fed7d0",
+                    "on-secondary-fixed-variant": "#5b403c",
+                    "on-tertiary-container": "#f8ffee",
+                    "surface": "#fbf9f5",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "on-primary-fixed": "#2f1500",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-dim": "#dbdad6",
+                    "inverse-surface": "#30312e",
+                    "tertiary": "#526049",
+                    "surface-variant": "#e4e2de",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "on-surface-variant": "#554336",
+                    "on-secondary-container": "#795c57",
+                    "surface-container-high": "#eae8e4",
+                    "inverse-on-surface": "#f2f0ed",
+                    "tertiary-container": "#6a7960",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#2b1613"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "masonry-gap": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Libre Caslon Text"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "display-lg-mobile": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<link href="mobile.css" rel="stylesheet"/>
+<script defer src="mobile.js"></script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="site-header w-full top-0 sticky z-50 bg-surface dark:bg-surface shadow-[0px_10px_30px_rgba(62,39,35,0.05)]">
+<div class="max-w-container-max mx-auto px-4 sm:px-gutter">
+<div class="flex justify-between items-center py-3 md:py-4 gap-2">
+<a class="font-display-lg text-base sm:text-headline-sm text-primary dark:text-primary-fixed-dim truncate min-w-0" site-logo" href="index.html">The Amber Cup</a>
+<div class="flex items-center gap-2 shrink-0">
+<a class="hidden sm:inline-flex md:hidden bg-primary text-on-primary px-4 py-2 rounded-full font-label-md text-label-md text-xs sm:text-sm hover:bg-primary-container transition-colors" href="menu.html">Order</a>
+<button type="button" id="mobile-menu-btn" class="md:hidden flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant/40 text-primary hover:bg-surface-container transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+<span class="material-symbols-outlined icon-menu text-2xl">menu</span>
+<span class="material-symbols-outlined icon-close text-2xl">close</span>
+</button>
+<a class="hidden md:inline-flex bg-primary text-on-primary px-6 lg:px-8 py-2.5 lg:py-3 rounded-full font-label-md text-label-md hover:bg-primary-container transition-colors" href="menu.html">Order Now</a>
+</div>
+</div>
+<div class="hidden md:flex items-center justify-center gap-8 pb-3 border-t border-outline-variant/20 pt-3">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="menu.html">Menu</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 transition-colors duration-300" href="about.html">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+<div id="mobile-menu" class="md:hidden hidden border-t border-outline-variant/30 pb-4" role="navigation" aria-label="Mobile navigation">
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="index.html">Home</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-primary font-semibold" href="about.html">About</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="gallery.html">Gallery</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+<a class="mt-2 block w-full text-center bg-primary text-on-primary py-3.5 rounded-full font-label-md text-label-md" href="menu.html">Order Now</a>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative hero-mobile hero-dark min-h-[420px] sm:min-h-[500px] h-[60vh] sm:h-[80vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A warm and inviting interior of a specialty coffee shop with soft natural sunlight streaming through large windows. The scene features wooden furniture, lush green indoor plants, and a misty morning atmosphere that evokes a sense of peace and a cozy digital escape. The color palette is dominated by creamy neutrals, deep ambers, and soft sages." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9A8varIUmN3AosDlCL0m-1GspFipXu634Bchevv04mYPJRjXxcZsWYzuVq6DTsPZjyj4l_Hiii0Mfogkgurc-IB4CSuXsXHkEe767-CPUPougLwgj5LKXKTUvJoOAwxJLYEXwtC2mS7ehwM-HY78oC2LWZsxNxnnl6_8CEop7gIyvTZvdmM2zIT1Hgx2NeZ0yviLDZMWG1uHCL3Rv8H7gUkGEsi8ENxD2OfJ1cdkdrd-zrmX1WLMfEll0ODhd_UpuVmFb2KV_Op_h"/>
+<div class="absolute inset-0 bg-black/30 backdrop-blur-[2px]"></div>
+</div>
+<div class="hero-inner relative z-10 px-4 sm:px-gutter md:px-margin-desktop max-w-container-max mx-auto text-white">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg max-w-2xl mb-6">A Sanctuary in the Heart of Sector 18.</h1>
+<p class="font-body-lg text-body-lg max-w-xl opacity-90">Born from a love for slow mornings and the perfect brew, The Amber Cup is Barnala's intentional cozy escape.</p>
+</div>
+</section>
+<!-- Our Origin Story -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 px-4 sm:px-gutter md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-12 items-center">
+<div class="md:col-span-5 space-y-6">
+<span class="text-primary font-label-md text-label-md uppercase tracking-widest">Our Beginning</span>
+<h2 class="font-headline-md text-headline-md text-secondary">The Barnala Story</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        In the bustling streets of Sector 18, Barnala, we felt something was missing—a place where time slowed down. The Amber Cup wasn't built just to serve coffee; it was envisioned as a living room for the community.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Our journey started in a small, sun-drenched corner unit. We spent months sourcing reclaimed wood, hand-selecting artisanal ceramics, and perfecting a roast that tastes like a warm hug. Every brick in this cafe carries the story of our passion for the perfect "cozy escape."
+                    </p>
+<div class="flex items-center gap-4 py-4">
+<span class="material-symbols-outlined text-primary text-4xl">local_cafe</span>
+<div class="h-px bg-outline-variant flex-grow"></div>
+<span class="material-symbols-outlined text-primary text-4xl">favorite</span>
+</div>
+</div>
+<div class="md:col-span-7 about-photo-grid grid grid-cols-2 gap-3 sm:gap-masonry-gap">
+<div class="space-y-4">
+<img class="rounded-xl w-full h-80 object-cover shadow-lg" data-alt="Close-up shot of a barista meticulously pouring steamed milk into a ceramic cup creating intricate latte art. The lighting is soft and golden, highlighting the steam and the rich texture of the coffee. The background shows a hint of a warm, wooden coffee bar and amber glass jars." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLaWXItahIHSschDBvN6CP3WAcmqWOUjjZr4eNmD3E1SSTlHrHPKKBhOZy9TGrLCuFABPpKoWFcuhSueVrSu9KLhWc2JokKZKA_ohqkft2f7cCJTebAexRDHAM4KSSgtq0Yc7NaHBo6AIIyfOFdjRFj75dYP8bXPRVo8EJxHQDhlxhabeD7BnBBT2vi5EbYoJn8Cbsw809_dP9do1zqkAw7aqP2IkNVePnO58dvgtuoSbIWU6yOnuqWfXWeOHL4cNzopQ2_MpoRNX5"/>
+<img class="rounded-xl w-full h-64 object-cover shadow-lg" data-alt="A cozy nook in a cafe with a plush velvet armchair, a small marble table holding a half-finished book and a steaming cup of tea. The floor is made of warm hardwood, and a soft sage green plant sits in the corner, creating a tactile and organic atmosphere for relaxation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfDU6fYud0xu9UXvl6tNmEx766inImt5MjYxN2wLqq-xWS5m7gYZsdxh6lPxuF-7DxszMUqa0C7UEEyYsH-rYq4-WedxcIU5kPXsuJ55ZYB16-ExR4Lmi0r0cBQkG9GXYRVyKFGpytSulXqA8GuLWwrWDHgzgcqO5EbMg1iXzCf9g3pimoxAx8IAu3UToVtS-6G-lHTHGxrLEbEGuIoA2WMDUZaFxQKq6_Q7rBBW289rbaiW2SkN-aOewVfu25KeJlaMhM8rVUjdA9"/>
+</div>
+<div class="pt-12 space-y-4">
+<img class="rounded-xl w-full h-96 object-cover shadow-lg" data-alt="Interior view of a modern cafe in Sector 18 Barnala, showing high-quality photography of a well-lit space. The decor is a mix of minimalist and tactile design, featuring creamy off-white walls and large windows that let in abundant natural light. The mood is serene and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhV6ADgpeWvkaeTGRyJzkNDh8glUdYTe1d9TRtalF3DOVU69vYApAVWC5l1RBIEWXhJ6ADCkxC8j49eCxIUzmjGIlSCfQj6Pu97DeqHXOB4rHYtJi4CjP60svboa7UMLRe1_FTP7N30TTVS5_1puU8_NRFiRmAS2y8lEJ7NRW-uYNDLQTFTpndCneNq7opPuZUVM6E-g_Kuk2u1kJqPHysyKrfsWk600U4_FoFFIBnlvOgAkyOl_qyPqSTwTo3lVdEGxmAscO061T5"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Section - Bento Style -->
+<section class="bg-surface-container section-mobile py-12 sm:py-20 md:py-24">
+<div class="px-4 sm:px-gutter md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-secondary">The Amber Philosophy</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Bento Item 1 -->
+<div class="bento-card bg-surface card-mobile p-6 sm:p-10 rounded-xl shadow-[0px_10px_30px_rgba(62,39,35,0.05)] border border-surface-container-highest transition-transform hover:-translate-y-2">
+<div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary">eco</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Organic Roots</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We source only ethical, organic beans from estates that respect the earth as much as we do.</p>
+</div>
+<!-- Bento Item 2 -->
+<div class="bento-card bg-primary text-on-primary card-mobile p-6 sm:p-10 rounded-xl shadow-lg transition-transform hover:-translate-y-2">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">The Escape</h3>
+<p class="font-body-md text-body-md opacity-90">Every corner of our Sector 18 space is designed to be a sanctuary from the digital noise of the modern world.</p>
+</div>
+<!-- Bento Item 3 -->
+<div class="bento-card bg-surface card-mobile p-6 sm:p-10 rounded-xl shadow-[0px_10px_30px_rgba(62,39,35,0.05)] border border-surface-container-highest transition-transform hover:-translate-y-2">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary">groups</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Community</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">More than a cafe, we are a hub for Barnala's creators, dreamers, and early risers.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet the Team -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 px-4 sm:px-gutter md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mobile-center flex flex-col md:flex-row justify-between items-center md:items-end mb-10 sm:mb-16 gap-4 sm:gap-6">
+<div class="max-w-xl">
+<span class="text-primary font-label-md text-label-md uppercase tracking-widest">Our People</span>
+<h2 class="font-headline-md text-headline-md text-secondary mt-2">The Hands Behind the Brew</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Meet our dedicated team of baristas who bring warmth and expertise to every single cup.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-masonry-gap">
+<!-- Barista 1 -->
+<div class="group relative">
+<div class="aspect-[3/4] overflow-hidden rounded-xl mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgvBRDkF0yOTbPf0fljTovhHxEkyQvpMpX-NzGn7YCKP8e8rr46Vv6Mc889_NKekjjAlrffyfq2zA9pZZMMTqj2Nyug3jmc_JDV7-Xrm0GFGj_3Ow2qI8p7XmjJeq2DUTxNeBjrRRwQ00co6Ys7iUJFC4givIW-np5rwlcKxIfm0wWpEGJDpRw8U802CON1nxpbGI5arJ3A3LHiA5VA2Z_mpi42AKbJ_y9tk2vwcre3Tl7lkTsf3UFGd-6VLwLl9kVvNbly4MLgvY1"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-label-md text-label-md">Chief Barista</span>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Arjun Sharma</h4>
+<p class="text-secondary font-label-md text-label-md">Master Roaster</p>
+</div>
+<!-- Barista 2 -->
+<div class="group relative team-stagger pt-0 sm:pt-8">
+<div class="aspect-[3/4] overflow-hidden rounded-xl mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Professional headshot of a female barista with a warm smile, wearing a leather apron in a sun-drenched cafe. The lighting is soft and golden, catching the steam from a coffee machine in the background. High-quality editorial style photography with a focus on friendly hospitality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8zFs_9NFc9qKtY1AtnCIpE-LHqLqpgO1A5q251I8jEAYCdTqPjELypOKXru3XhnRUcbT4ZQIALB0f7Mg9Yq6HByCU7Z9sFMgDVeLLZJyzogghxS8GnfKYZbrWp0Yjd6MucBE9CnV7HFRptmwQ5XTZvs9FCtdgHT0I5wWO33wTEuRBrFY2_9LIhx2P89-QoInY2BXNK7EcN5J83draXRWHmDbF1mlmNPv5ssZVbfdrMXtLFwey40bqL3EUzao1u8NWoM1gvEyidG2Y"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-label-md text-label-md">Latte Artist</span>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Priya Kaur</h4>
+<p class="text-secondary font-label-md text-label-md">Senior Barista</p>
+</div>
+<!-- Barista 3 -->
+<div class="group relative">
+<div class="aspect-[3/4] overflow-hidden rounded-xl mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Professional headshot of a male barista in a cozy cafe setting. He is wearing a minimalist dark brown apron and smiling warmly. The background is softly blurred, showing amber lighting and glass containers, maintaining the 'cozy escape' theme of the cafe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDM8vaFz-e3JbDaagasZDud9fSEjr1aXrcaQirbX_YuZwshqZNB5TYfm-Q2m6R-_d_YehKINVOrzTe8AwISIwIp88xZ8lSW90yPRUWs9Vnku7A3sq_k_pLpYgl02VnO_JbHt1Z9HThdT07GKyf7h1xGv13sI3f9Vmxl8tvzmDf35LqYRWWI8gdLHMV6F90U8Fm6F2oSW-tvX8tgQGZ36MiXT-Y63OCSsx3vqhSMoUi604z87VERpZEAwLH1p-6wHak_dFcx-ytOZ-86"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-label-md text-label-md">Customer Delight</span>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Rohan Singh</h4>
+<p class="text-secondary font-label-md text-label-md">Barista</p>
+</div>
+<!-- Barista 4 -->
+<div class="group relative team-stagger pt-0 sm:pt-8">
+<div class="aspect-[3/4] overflow-hidden rounded-xl mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up professional headshot of a friendly female barista in a warm, amber-lit cafe. She is smiling confidently, with an out-of-focus background of coffee equipment and soft wooden textures. The aesthetic is clean, warm, and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR_vMaUW6qArX7N6V9rugr4otQEGMwUkNzatlxTsdhmeY4s2TGNeaKYXYh8YrgEqaKav5fcvHXbIj6xY3LSJhoz9JVg5_J6tScj31SUmRJM_W5nM_Sb2vIk25_afbwogPLqlR2RPhVOTGrEOiiDyGafQCQt6ZP9FlmlYwtNTMdyZNZSpzHufzx_U1puK-rtOJM0G2iPld4NGVJMJqMOQEDu7lkV2zlUoef17c687WnEPwsDrNMieKBUK3NJe33zJEbLnDfBwhzEWZv"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-label-md text-label-md">Pour-over Expert</span>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Meher Gill</h4>
+<p class="text-secondary font-label-md text-label-md">Barista</p>
+</div>
+</div>
+</section>
+<!-- Inviting Contact Section -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 bg-surface relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A wide atmospheric shot of a cozy cafe interior at dusk. Warm amber lights glow from within, reflecting on polished wooden surfaces. Outside the window, the soft colors of twilight create a serene, quiet mood. The scene is deeply inviting and reinforces the 'cozy escape' brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_462TIcdLFIJ9-Emgf8hqv5Glp8ByfGwL3PghMkAbB2a-3YM_QKpuCC-ozsVTHOVzzMdFE_8dvzfdfInulvn9u6CxbFqZFKNQqnmcNJHDH8xWrfHZU0VpPNbONJl92hOUQbGxyumWJgjTv1JQkl4nJiTOf13-BhA5XM4tIvkB31KjJAevJ5RHDcAsOisU4E-CcCRv4YKvbul3zosGRXl9o7eZZIeOf_26kWYZKHfGsKdCfoyEsIMW-YR-Gbg69awnXxeXzcVKpPBC"/>
+<div class="absolute inset-0 bg-surface/80 backdrop-blur-sm"></div>
+</div>
+<div class="relative z-10 px-4 sm:px-gutter md:px-margin-desktop max-w-container-max mx-auto">
+<div class="max-w-4xl mx-auto mobile-form bg-white rounded-xl shadow-2xl p-5 sm:p-8 md:p-16 border border-tertiary-fixed">
+<div class="text-center mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Join the Conversation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Have a question about our roasts or want to book our cozy corner for an event?</p>
+</div>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative floating-label-input">
+<input class="block w-full px-0 py-2.5 bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-all font-body-md" id="name" placeholder=" " type="text"/>
+<label class="absolute top-2.5 left-0 text-on-surface-variant duration-300 transform font-body-md origin-[0]" for="name">Full Name</label>
+</div>
+<div class="relative floating-label-input">
+<input class="block w-full px-0 py-2.5 bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-all font-body-md" id="email" placeholder=" " type="email"/>
+<label class="absolute top-2.5 left-0 text-on-surface-variant duration-300 transform font-body-md origin-[0]" for="email">Email Address</label>
+</div>
+</div>
+<div class="relative floating-label-input">
+<textarea class="block w-full px-0 py-2.5 bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-all font-body-md" id="message" placeholder=" " rows="3"></textarea>
+<label class="absolute top-2.5 left-0 text-on-surface-variant duration-300 transform font-body-md origin-[0]" for="message">Your Story or Inquiry</label>
+</div>
+<div class="text-center">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-12 py-4 rounded-full hover:bg-primary-container transition-all duration-300 transform hover:scale-105 shadow-md" type="submit">
+                                Send a Message
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="site-footer w-full mt-auto bg-surface-container dark:bg-surface-container-highest">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-masonry-gap px-4 sm:px-gutter py-10 sm:py-12 max-w-container-max mx-auto">
+<div class="space-y-4">
+<span class="font-display-lg text-headline-sm text-primary">The Amber Cup</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Crafting cozy escapes and specialty coffee in the heart of Sector 18, Barnala.
+                </p>
+<div class="flex space-x-4 pt-2">
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">star</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">map</span></a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Quick Links</h4>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="menu.html">Our Menu</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Find Us</h4>
+<div class="flex items-start space-x-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<p class="font-body-md text-body-md">Sector 18, Opp. Rose Garden,<br/>Barnala, Punjab 148101</p>
+</div>
+<div class="flex items-center space-x-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<p class="font-body-md text-body-md">Mon - Sun: 8:00 AM - 10:00 PM</p>
+</div>
+</div>
+</div>
+<div class="px-4 sm:px-gutter py-6 border-t border-outline-variant max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 opacity-80">
+<p class="font-body-md text-body-md text-secondary">© 2024 The Amber Cup. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-secondary hover:text-primary" href="#">Instagram</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary" href="#">Facebook</a>
+</div>
+</div>
+</footer>
+</body></html>

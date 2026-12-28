@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Amber Cup | Your Daily Escape</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#745853",
+                    "primary-container": "#b15f00",
+                    "surface-bright": "#fbf9f5",
+                    "tertiary-fixed": "#d8e8ca",
+                    "on-tertiary-fixed-variant": "#3d4b35",
+                    "outline": "#887364",
+                    "outline-variant": "#dbc2b0",
+                    "surface-container-low": "#f5f3ef",
+                    "primary-fixed-dim": "#ffb77d",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#131f0c",
+                    "secondary-fixed": "#ffdad4",
+                    "background": "#fbf9f5",
+                    "on-background": "#1b1c1a",
+                    "tertiary-fixed-dim": "#bcccaf",
+                    "primary": "#8d4b00",
+                    "secondary-fixed-dim": "#e3beb8",
+                    "primary-fixed": "#ffdcc3",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#904d00",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#ffb77d",
+                    "secondary-container": "#fed7d0",
+                    "on-secondary-fixed-variant": "#5b403c",
+                    "on-tertiary-container": "#f8ffee",
+                    "surface": "#fbf9f5",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "on-primary-fixed": "#2f1500",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-dim": "#dbdad6",
+                    "inverse-surface": "#30312e",
+                    "tertiary": "#526049",
+                    "surface-variant": "#e4e2de",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "on-surface-variant": "#554336",
+                    "on-secondary-container": "#795c57",
+                    "surface-container-high": "#eae8e4",
+                    "inverse-on-surface": "#f2f0ed",
+                    "tertiary-container": "#6a7960",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#2b1613"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "masonry-gap": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Libre Caslon Text"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "display-lg-mobile": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(251, 249, 245, 0.9) 0%, rgba(251, 249, 245, 0.4) 50%, rgba(251, 249, 245, 0) 100%);
+        }
+        .masonry-item:nth-child(even) { margin-top: 32px; }
+    </style>
+<link href="mobile.css" rel="stylesheet"/>
+<script defer src="mobile.js"></script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="site-header w-full top-0 sticky z-50 bg-surface dark:bg-surface shadow-[0px_10px_30px_rgba(62,39,35,0.05)]">
+<div class="max-w-container-max mx-auto px-4 sm:px-gutter">
+<div class="flex justify-between items-center py-3 md:py-4 gap-2">
+<a class="font-display-lg text-base sm:text-headline-sm text-primary dark:text-primary-fixed-dim truncate min-w-0" site-logo" href="index.html">The Amber Cup</a>
+<div class="flex items-center gap-2 shrink-0">
+<a class="hidden sm:inline-flex md:hidden bg-primary text-on-primary px-4 py-2 rounded-full font-label-md text-label-md text-xs sm:text-sm hover:bg-primary-container transition-colors" href="menu.html">Order</a>
+<button type="button" id="mobile-menu-btn" class="md:hidden flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant/40 text-primary hover:bg-surface-container transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+<span class="material-symbols-outlined icon-menu text-2xl">menu</span>
+<span class="material-symbols-outlined icon-close text-2xl">close</span>
+</button>
+<a class="hidden md:inline-flex bg-primary text-on-primary px-6 lg:px-8 py-2.5 lg:py-3 rounded-full font-label-md text-label-md hover:bg-primary-container transition-colors" href="menu.html">Order Now</a>
+</div>
+</div>
+<div class="hidden md:flex items-center justify-center gap-8 pb-3 border-t border-outline-variant/20 pt-3">
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 transition-colors duration-300" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="menu.html">Menu</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="about.html">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+<div id="mobile-menu" class="md:hidden hidden border-t border-outline-variant/30 pb-4" role="navigation" aria-label="Mobile navigation">
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-primary font-semibold" href="index.html">Home</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="about.html">About</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="gallery.html">Gallery</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+<a class="mt-2 block w-full text-center bg-primary text-on-primary py-3.5 rounded-full font-label-md text-label-md" href="menu.html">Order Now</a>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative hero-mobile min-h-[520px] sm:min-h-[600px] h-[70vh] sm:h-[85vh] w-full overflow-hidden flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="The Amber Cup Interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBinuVWKX2bMih7n-LPiIUoIrT6JLq2xiL8KmKRJ4SyOArjfwKbTVPk8K6e1uvz0c8PzOmnmg9fxy8JnU0mN6B1GxPjmtMbf4NDq0MirgDlihPBy4XRDUgrRRkmCLXlg-mQg5jpeHxjfSNGRV8jIerJ4mSSZNMTXLZbyqLY-ZLSlY9c6c60XzPiXDV98WvP-nZKqCr1trQebaeZu16uTuMjwS-I3zrpieTcsE649ZBTERs82Qo9n1TxADx8qKW2vEiMeubgGm-LwG0Z"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-4 sm:px-gutter md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="hero-inner max-w-2xl">
+<span class="inline-block font-label-md text-label-md text-primary tracking-widest mb-3 sm:mb-4 uppercase">Est. 2024</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4 sm:mb-6">
+                        Your Daily Escape
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 sm:mb-10 max-w-lg">
+                        Find your rhythm in the gentle hum of our roastery. A sanctuary crafted for slow mornings, inspired afternoons, and the perfect cup of amber-hued coffee.
+                    </p>
+<div class="hero-actions flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
+<a href="menu.html" class="bg-primary text-on-primary px-6 sm:px-10 py-3.5 sm:py-4 rounded-full w-full sm:w-auto font-label-md text-label-md hover:shadow-xl transition-all duration-300 active:scale-95 text-center">
+                            View Menu
+                        </a>
+<a href="about.html" class="border border-secondary text-secondary px-6 sm:px-10 py-3.5 sm:py-4 rounded-full w-full sm:w-auto font-label-md text-label-md hover:bg-secondary hover:text-white transition-all duration-300 text-center">
+                            Our Story
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Values/Features Bento Grid -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 px-4 sm:px-gutter md:px-margin-desktop bg-surface-bright">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Feature 1 -->
+<div class="bento-card md:col-span-4 bg-white card-mobile p-6 sm:p-10 rounded-xl shadow-[0px_10px_30px_rgba(62,39,35,0.05)] border border-outline-variant/20">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Ethically Sourced</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We partner directly with farmers in Ethiopia and Brazil to bring you the finest seasonal beans.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bento-card md:col-span-4 bg-white card-mobile p-6 sm:p-10 rounded-xl shadow-[0px_10px_30px_rgba(62,39,35,0.05)] border border-outline-variant/20">
+<div class="w-12 h-12 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">auto_stories</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Quiet Nooks</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Designed for deep work or deep conversations, our space adapts to your state of mind.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bento-card md:col-span-4 bg-white card-mobile p-6 sm:p-10 rounded-xl shadow-[0px_10px_30px_rgba(62,39,35,0.05)] border border-outline-variant/20">
+<div class="w-12 h-12 bg-primary-fixed text-on-primary-fixed-variant rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">bakery_dining</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Artisan Pastries</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Freshly baked every morning in our small-batch kitchen using organic, local butter.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Cozy Atmosphere Section -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 px-4 sm:px-gutter md:px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-8 sm:gap-16">
+<div class="relative order-2 md:order-1">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-tertiary-fixed rounded-full blur-3xl opacity-30 animate-pulse"></div>
+<div class="rounded-xl overflow-hidden shadow-2xl relative z-10">
+<img alt="Cozy Reading Nook" class="w-full h-auto hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt2Cj7p-BMUveA28x9kSiUmjiT8EG83HLgPQgfcUe5RruDf40H_WCxJIzwz8hxnc9dpYXV8m_Cfv-TMgCG_Ko3O6_mxM3jdUL3AZr29J6I0dmxAGXR-YwEHGyEUdymjg5hlpgdvVLkfz63Fvp8bNaG4OD_MKqioOK5Oiuc6Z5gJwBQ-qeQxb4gV_L4u_NzQ8tYXYow-us1Ru47ddl-Fqc5cimwO0EPm-3D7e-wDI98r7CTFZI3FHvaS29d47w2ajKotQEMC6A4VH3J"/>
+</div>
+<div class="absolute -bottom-6 -right-6 p-6 bg-white rounded-lg shadow-xl z-20 hidden lg:block">
+<p class="font-display-lg text-headline-sm text-primary mb-1 italic">"The perfect corner for a rainy Tuesday."</p>
+<p class="font-label-md text-label-md text-secondary">— Local Regular</p>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Atmosphere</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-on-surface leading-tight">
+                        A Sanctuary for <br/><span class="text-primary">Slow Living</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        We believe the best coffee is enjoyed without a rush. Our reading nooks are curated with a library of classics and journals, inviting you to disconnect from the digital noise and reconnect with the present moment.
+                    </p>
+<ul class="mobile-list space-y-4">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span class="font-body-md text-body-md">Hand-selected vinyl collection playing all day</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span class="font-body-md text-body-md">Scent-profiled with essential oils and roasting beans</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span class="font-body-md text-body-md">Ergonomic seating for extended stays</span>
+</li>
+</ul>
+<div class="pt-6">
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 group" href="about.html">
+                            Explore our philosophy
+                            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform duration-300">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Highlight -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 px-4 sm:px-gutter md:px-margin-desktop bg-surface-container">
+<div class="max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-on-surface mb-4">Curated Selections</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">From our signature Amber Latte to seasonal vegan delights, every item is a labor of love.</p>
+</div>
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-20 gap-y-12">
+<!-- Menu Item -->
+<div class="info-row flex items-start gap-4">
+<div class="flex-grow">
+<div class="menu-price-row flex items-baseline justify-between mb-2">
+<h4 class="font-display-lg text-body-lg font-bold">Signature Amber Latte</h4>
+<div class="price-leader flex-grow border-b border-dotted border-outline-variant mx-4"></div>
+<span class="price-tag menu-price font-label-md text-label-md text-primary">$6.50</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant">House-made honeycomb syrup, double espresso, and steamed oat milk.</p>
+</div>
+</div>
+<!-- Menu Item -->
+<div class="info-row flex items-start gap-4">
+<div class="flex-grow">
+<div class="menu-price-row flex items-baseline justify-between mb-2">
+<h4 class="font-display-lg text-body-lg font-bold">Smoked Vanilla Cold Brew</h4>
+<div class="price-leader flex-grow border-b border-dotted border-outline-variant mx-4"></div>
+<span class="price-tag menu-price font-label-md text-label-md text-primary">$5.75</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant">12-hour cold extraction with a hint of mesquite-smoked vanilla bean.</p>
+</div>
+</div>
+<!-- Menu Item -->
+<div class="info-row flex items-start gap-4">
+<div class="flex-grow">
+<div class="menu-price-row flex items-baseline justify-between mb-2">
+<h4 class="font-display-lg text-body-lg font-bold">Almond Butter Croissant</h4>
+<div class="price-leader flex-grow border-b border-dotted border-outline-variant mx-4"></div>
+<span class="price-tag menu-price font-label-md text-label-md text-primary">$4.50</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant">Flaky double-baked pastry filled with toasted almond cream.</p>
+</div>
+</div>
+<!-- Menu Item -->
+<div class="info-row flex items-start gap-4">
+<div class="flex-grow">
+<div class="menu-price-row flex items-baseline justify-between mb-2">
+<h4 class="font-display-lg text-body-lg font-bold">Matcha Blossom Tonic</h4>
+<div class="price-leader flex-grow border-b border-dotted border-outline-variant mx-4"></div>
+<span class="price-tag menu-price font-label-md text-label-md text-primary">$6.25</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant">Ceremonial grade matcha whisked with elderflower and sparkling water.</p>
+</div>
+</div>
+</div>
+<div class="text-center mt-12 sm:mt-16 px-2">
+<a href="menu.html" class="mobile-btn-full inline-flex border border-primary text-primary px-8 sm:px-12 py-3.5 sm:py-4 rounded-full font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300">
+                    Full Experience Menu
+                </a>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="section-mobile py-12 sm:py-20 md:py-24 px-4 sm:px-gutter md:px-margin-desktop">
+<div class="max-w-container-max mx-auto bg-tertiary-fixed/30 rounded-xl cta-mobile p-6 sm:p-12 md:p-20 relative overflow-hidden">
+<div class="deco-icon absolute top-0 right-0 p-12 opacity-10">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+</div>
+<div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-12 items-center">
+<div>
+<h2 class="font-display-lg text-headline-md mb-6">Come Say Hello</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">We're tucked away in the heart of the arts district. Follow the aroma of roasting beans.</p>
+<div class="space-y-6">
+<div class="info-row flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<p class="font-body-md text-body-md">124 Amber Way, Art District, Metropolis</p>
+</div>
+<div class="info-row flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<p class="font-body-md text-body-md">Mon–Fri: 7am–8pm | Sat–Sun: 8am–9pm</p>
+</div>
+<div class="info-row flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<p class="font-body-md text-body-md">hello@theambercup.com</p>
+</div>
+</div>
+</div>
+<form class="mobile-form bg-white p-5 sm:p-8 rounded-lg shadow-xl space-y-6">
+<div>
+<input class="w-full border-0 border-b border-outline-variant focus:border-primary focus:ring-0 py-3 bg-transparent font-body-md" placeholder="Name" type="text"/>
+</div>
+<div>
+<input class="w-full border-0 border-b border-outline-variant focus:border-primary focus:ring-0 py-3 bg-transparent font-body-md" placeholder="Email Address" type="email"/>
+</div>
+<div>
+<textarea class="w-full border-0 border-b border-outline-variant focus:border-primary focus:ring-0 py-3 bg-transparent font-body-md" placeholder="Tell us something sweet..." rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-label-md text-label-md hover:bg-primary-container transition-colors" type="submit">
+                            Send Message
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="site-footer w-full mt-auto bg-surface-container dark:bg-surface-container-highest">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-masonry-gap px-4 sm:px-gutter py-10 sm:py-12 max-w-container-max mx-auto">
+<div class="space-y-6">
+<a class="font-display-lg text-headline-sm text-primary" href="index.html">The Amber Cup</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Crafting moments of warmth and connection, one cup at a time.</p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim uppercase tracking-widest">Navigation</h4>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim font-bold opacity-80 hover:opacity-100 transition-opacity" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity" href="menu.html">Menu</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity" href="about.html">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity" href="gallery.html">Gallery</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim uppercase tracking-widest">Legal &amp; Support</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100" href="contact.html">Contact Us</a>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">© 2024 The Amber Cup. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        if (window.matchMedia('(min-width: 768px)').matches) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8', 'translate-y-10');
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('section, .masonry-item').forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+                observer.observe(el);
+            });
+        }
+    </script>
+</body></html>

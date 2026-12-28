@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | The Amber Cup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#745853",
+                    "primary-container": "#b15f00",
+                    "surface-bright": "#fbf9f5",
+                    "tertiary-fixed": "#d8e8ca",
+                    "on-tertiary-fixed-variant": "#3d4b35",
+                    "outline": "#887364",
+                    "outline-variant": "#dbc2b0",
+                    "surface-container-low": "#f5f3ef",
+                    "primary-fixed-dim": "#ffb77d",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#131f0c",
+                    "secondary-fixed": "#ffdad4",
+                    "background": "#fbf9f5",
+                    "on-background": "#1b1c1a",
+                    "tertiary-fixed-dim": "#bcccaf",
+                    "primary": "#8d4b00",
+                    "secondary-fixed-dim": "#e3beb8",
+                    "primary-fixed": "#ffdcc3",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#904d00",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#ffb77d",
+                    "secondary-container": "#fed7d0",
+                    "on-secondary-fixed-variant": "#5b403c",
+                    "on-tertiary-container": "#f8ffee",
+                    "surface": "#fbf9f5",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "on-primary-fixed": "#2f1500",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-dim": "#dbdad6",
+                    "inverse-surface": "#30312e",
+                    "tertiary": "#526049",
+                    "surface-variant": "#e4e2de",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "on-surface-variant": "#554336",
+                    "on-secondary-container": "#795c57",
+                    "surface-container-high": "#eae8e4",
+                    "inverse-on-surface": "#f2f0ed",
+                    "tertiary-container": "#6a7960",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#2b1613"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "masonry-gap": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Libre Caslon Text"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "display-lg-mobile": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-grid {
+            columns: 1;
+            column-gap: 16px;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                columns: 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                columns: 3;
+            }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 16px;
+        }
+    </style>
+<link href="mobile.css" rel="stylesheet"/>
+<script defer src="mobile.js"></script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="site-header w-full top-0 sticky z-50 bg-surface dark:bg-surface shadow-[0px_10px_30px_rgba(62,39,35,0.05)]">
+<div class="max-w-container-max mx-auto px-4 sm:px-gutter">
+<div class="flex justify-between items-center py-3 md:py-4 gap-2">
+<a class="font-display-lg text-base sm:text-headline-sm text-primary dark:text-primary-fixed-dim truncate min-w-0" site-logo" href="index.html">The Amber Cup</a>
+<div class="flex items-center gap-2 shrink-0">
+<a class="hidden sm:inline-flex md:hidden bg-primary text-on-primary px-4 py-2 rounded-full font-label-md text-label-md text-xs sm:text-sm hover:bg-primary-container transition-colors" href="menu.html">Order</a>
+<button type="button" id="mobile-menu-btn" class="md:hidden flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant/40 text-primary hover:bg-surface-container transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+<span class="material-symbols-outlined icon-menu text-2xl">menu</span>
+<span class="material-symbols-outlined icon-close text-2xl">close</span>
+</button>
+<a class="hidden md:inline-flex bg-primary text-on-primary px-6 lg:px-8 py-2.5 lg:py-3 rounded-full font-label-md text-label-md hover:bg-primary-container transition-colors" href="menu.html">Order Now</a>
+</div>
+</div>
+<div class="hidden md:flex items-center justify-center gap-8 pb-3 border-t border-outline-variant/20 pt-3">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="menu.html">Menu</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="about.html">About</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 transition-colors duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+<div id="mobile-menu" class="md:hidden hidden border-t border-outline-variant/30 pb-4" role="navigation" aria-label="Mobile navigation">
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="index.html">Home</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="about.html">About</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-primary font-semibold" href="gallery.html">Gallery</a>
+<a class="block py-3.5 px-1 font-label-md text-label-md border-b border-outline-variant/30 transition-colors text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+<a class="mt-2 block w-full text-center bg-primary text-on-primary py-3.5 rounded-full font-label-md text-label-md" href="menu.html">Order Now</a>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-4 sm:px-gutter py-10 sm:py-16 md:py-20">
+<!-- Hero Title Section -->
+<div class="page-intro mb-12 sm:mb-16 md:mb-24 text-center max-w-2xl mx-auto px-2">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-on-surface">Moments Captured in Amber</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Step into our sanctuary of warmth and slow living. Each frame tells the story of our craft, from the first pour of the morning to the golden hour light in our favorite corner.</p>
+</div>
+<!-- Masonry Gallery -->
+<section class="masonry-grid">
+<!-- Item 1: Interior Wide -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Cafe Interior" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBinuVWKX2bMih7n-LPiIUoIrT6JLq2xiL8KmKRJ4SyOArjfwKbTVPk8K6e1uvz0c8PzOmnmg9fxy8JnU0mN6B1GxPjmtMbf4NDq0MirgDlihPBy4XRDUgrRRkmCLXlg-mQg5jpeHxjfSNGRV8jIerJ4mSSZNMTXLZbyqLY-ZLSlY9c6c60XzPiXDV98WvP-nZKqCr1trQebaeZu16uTuMjwS-I3zrpieTcsE649ZBTERs82Qo9n1TxADx8qKW2vEiMeubgGm-LwG0Z"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">Atmosphere</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Sun-Drenched Nook</h3>
+</div>
+</div>
+</div>
+<!-- Item 2: Pastry Close-up -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Chocolate Pastry" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPrl_eX_mYah3-keaxpwodsB9HwNFuL7aKTBUvcXCQo_58Q3qUqQafOk5R1Lo_2me0xf0_NAGV3kMApJMqkuJegKrGM3IneQW7IZHfU_l8AAfUZIK2CMy74XmEdxvaVu0NRoQnpzt3El0Qceq6ogiUvyPrzfABbafOf0YbM-v_p7QwCEONAbwhcq0peJDZqTE7T6cXPdcT8HNz5K4HZwBBxcCN0zdjXJoVY9lA3oOOXGcDVJevz_ZSjyFeigjQg-2Y6T-5exmABWQN"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">Signature</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Artisan Pains au Chocolat</h3>
+</div>
+</div>
+</div>
+<!-- Item 3: Coffee Beans (Square-ish) -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Coffee Beans" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFwIAPDXR2kpUVQ69W6qnie6FID-HZE3rEet9wbRZAa6PN-3dzVGTtZ38RdP25hdtEjvv42OhfUD3B3F_XMbQ1oczFi1Nvbc6ErQquCt0dWx8PpyEBNql40UiLMNR6u9y_GNT7I0sSNjoSWsgycToEHPvGG89abxJqk_M7O33NvdblQyYUCdUOkv65txF8rgh8s560fp5g8Ulj0Tn-i9fjei01GoIlaTpMCEkRW_dkOuZnaDV_VeF4SBkNHWPO60ZHZdE6psbgf2c3"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">The Craft</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Freshly Ground Daily</h3>
+</div>
+</div>
+</div>
+<!-- Item 4: Reading Nook (Portrait) -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Reading Nook" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt2Cj7p-BMUveA28x9kSiUmjiT8EG83HLgPQgfcUe5RruDf40H_WCxJIzwz8hxnc9dpYXV8m_Cfv-TMgCG_Ko3O6_mxM3jdUL3AZr29J6I0dmxAGXR-YwEHGyEUdymjg5hlpgdvVLkfz63Fvp8bNaG4OD_MKqioOK5Oiuc6Z5gJwBQ-qeQxb4gV_L4u_NzQ8tYXYow-us1Ru47ddl-Fqc5cimwO0EPm-3D7e-wDI98r7CTFZI3FHvaS29d47w2ajKotQEMC6A4VH3J"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">Corner</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Library Suite</h3>
+</div>
+</div>
+</div>
+<!-- Item 5: Avocado Toast -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Avocado Toast" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8JiNZvvrnPQYW3N4XmP1iGUDLbTaQQ7rJrPFNCwws_smToU_lG4tgaG9Nq0RGe9BWIzDR7677Rxk0s-li2CqHh4YUljKRNY4UpVowPSG3I7qa3dApgvkJ4ixQxBXKpAasnOzr2vKu9OvKZExBBJJ4Db7mVfgmLS7ixBVhU3lpIjSkOPGq6h09pSi8G-7rvOR-_WgTvNpdPy7l6srds1JAv3NXC8dTz0FjRK7Xb7jRqAAk7-HT5YxMi7eR-DMrwsvmI0TjaUW2hqqN"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">Brunch</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Morning Greens</h3>
+</div>
+</div>
+</div>
+<!-- Item 6: Iced Coffee -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Iced Coffee" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRihqNZRJ71VekLXj2urOtn-eeecJjsfqAYHAKNiumCHFHQDcXr7vX7iVkHHDGY9zd2HTknRvG8dnJdwFQsAvLX8de9_2bNrYoXYKBHXKOF_cbFntbR9msmQ1Ct8N_kyULxBMhxf6-bD6hV1JEa9ZdVyxa6JAYQ6TFbqryWdeNyidpZAcWfSooNGp991HdWdNp_8Chbx7jNY0WocId2FMwourblD7MKn2i-XsuhXgHNk24qbeU4RIHEL45w2Bq6n9HdSv4MwZbFUkn"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">Cooling</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Amber Cold Brew</h3>
+</div>
+</div>
+</div>
+<!-- Item 7: Dessert Display -->
+<div class="masonry-item group relative overflow-hidden rounded-xl">
+<img alt="Dessert Counter" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7kcCucdAJsygxRfUYChl6NGf9e3lsiScuilGPPPpLRSNtCZhtHPsAGWoxssiWG1xTJL04vkaXBbF8Ms2Op8yvHEcheLp8h4J73Rau-FT_FfwwJFqI7ID1dKzFXNxZmyK59cK4ItYRNDFeDx-admiWBJCFi8-bdoNHZXKC88JNth_WFMRKLZJ2UmNgX9FF4Fx3-C90rAPgGD3ghSfswfHvgAkevDjGNrc3sFHl9l64fn4HCKqlDGTRXesgjfaYvgXycNK5fxl-Dixl"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="bg-surface/90 backdrop-blur-sm p-4 rounded-lg w-full">
+<p class="font-label-md text-label-md text-primary mb-1">Treats</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Counter Selection</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Aesthetic CTA Section -->
+<section class="mt-24 bg-surface-container rounded-2xl cta-mobile p-6 sm:p-12 md:p-20 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-tertiary-fixed/30 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-primary-fixed/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 max-w-xl mx-auto">
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-4 block">Visit Us</span>
+<h2 class="font-display-lg text-headline-md mb-6 text-on-surface">Experience the glow in person</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-10">We're open every day from 7am to 7pm. Come find your favorite corner and enjoy a cup crafted with care.</p>
+<div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-2">
+<button class="bg-primary text-on-primary px-6 sm:px-10 py-3.5 sm:py-4 rounded-full w-full sm:w-auto font-label-md text-label-md hover:bg-primary-container transition-all">Get Directions</a>
+<button class="border border-outline text-on-surface-variant px-6 sm:px-10 py-3.5 sm:py-4 rounded-full w-full sm:w-auto font-label-md text-label-md hover:bg-surface-bright transition-all">View Menu</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="site-footer w-full mt-auto bg-surface-container dark:bg-surface-container-highest">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-masonry-gap px-4 sm:px-gutter py-10 sm:py-12 max-w-container-max mx-auto items-start">
+<div class="space-y-4">
+<a class="font-display-lg text-headline-sm text-primary" href="index.html">The Amber Cup</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">A cozy escape for coffee lovers and dreamers. Founded on the belief that every cup should be an experience.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim uppercase tracking-wider mb-2">Connect</h4>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100" href="#">Facebook</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100" href="#">Pinterest</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">123 Espresso Lane, Warmth Valley</p>
+</div>
+<div class="flex flex-col gap-3 md:items-end">
+<h4 class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim uppercase tracking-wider mb-2">Navigation</h4>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100 font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100 font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors opacity-80 hover:opacity-100 font-body-md text-body-md" href="contact.html">Contact Us</a>
+<p class="font-body-md text-body-md text-on-surface-variant mt-6">© 2024 The Amber Cup. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        if (window.matchMedia('(min-width: 768px)').matches) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8', 'translate-y-10');
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('section, .masonry-item').forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+                observer.observe(el);
+            });
+        }
+    </script>
+</body></html>
